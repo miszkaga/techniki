@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#f5f5f5" stroke="#ccc"/>
+  <!-- Navbar -->
+  <rect x="0" y="0" width="800" height="60" fill="#e0e0e0" stroke="#999"/>
+  <text x="30" y="38" font-family="sans-serif" font-size="16" fill="#333">LOGO</text>
+  <text x="400" y="38" font-family="sans-serif" font-size="14" fill="#666">Strona główna | Zasady | Kontakt | PL/EN</text>
+  <!-- Breadcrumb -->
+  <text x="40" y="90" font-family="sans-serif" font-size="12" fill="#999">Strona główna > Zasady gry</text>
+  <!-- Article + Sidebar -->
+  <rect x="40" y="110" width="500" height="60" fill="#fff" stroke="#bbb"/>
+  <text x="290" y="148" font-family="sans-serif" font-size="22" fill="#333" text-anchor="middle">H1: Zasady gry w brydża</text>
+  <rect x="40" y="180" width="500" height="200" rx="4" fill="#fff" stroke="#bbb"/>
+  <text x="290" y="260" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Artykuł — sekcje z h2, p, img</text>
+  <text x="290" y="285" font-family="sans-serif" font-size="12" fill="#999" text-anchor="middle">Licytacja / Rozgrywka / Punktacja</text>
+  <rect x="40" y="400" width="500" height="200" rx="4" fill="#fff" stroke="#bbb"/>
+  <text x="290" y="500" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Kolejna sekcja artykułu</text>
+  <!-- Sidebar -->
+  <rect x="570" y="110" width="190" height="300" rx="8" fill="#fff" stroke="#bbb"/>
+  <text x="665" y="140" font-family="sans-serif" font-size="14" fill="#333" text-anchor="middle">Spis treści</text>
+  <text x="665" y="170" font-family="sans-serif" font-size="12" fill="#666" text-anchor="middle">1. Licytacja</text>
+  <text x="665" y="195" font-family="sans-serif" font-size="12" fill="#666" text-anchor="middle">2. Rozgrywka</text>
+  <text x="665" y="220" font-family="sans-serif" font-size="12" fill="#666" text-anchor="middle">3. Punktacja</text>
+  <text x="665" y="245" font-family="sans-serif" font-size="12" fill="#666" text-anchor="middle">4. Strategie</text>
+  <!-- Footer -->
+  <rect x="0" y="850" width="800" height="150" fill="#e0e0e0" stroke="#999"/>
+  <text x="400" y="930" font-family="sans-serif" font-size="16" fill="#333" text-anchor="middle">STOPKA</text>
+</svg>

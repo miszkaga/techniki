@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zasady gry w brydża — Bridge Puzzles</title>
+  <meta name="description" content="Poznaj zasady gry w brydża: licytacja, rozgrywka, punktacja i podstawowe strategie.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Przejdź do treści</a>
+
+  <header class="site-header">
+    <nav aria-label="Nawigacja główna">
+      <div class="nav-brand">
+        <img src="img/spade.svg" alt="" class="nav-logo">
+        <span class="nav-title">Bridge Puzzles</span>
+      </div>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Strona główna</a></li>
+        <li><a href="rules.html" class="nav-link active" aria-current="page">Zasady gry</a></li>
+        <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="rules-page">
+    <div class="rules-layout">
+
+      <article class="rules-article" aria-labelledby="rules-heading">
+        <header class="article-header">
+          <p class="breadcrumb" aria-label="Ścieżka nawigacji">
+            <a href="index.html">Strona główna</a> &rsaquo; Zasady gry
+          </p>
+          <h1 id="rules-heading">Zasady gry w brydża</h1>
+          <p class="article-intro">Brydż sportowy to gra karciana rozgrywana przez czterech graczy tworzących dwie pary. Poniżej znajdziesz kompletny przewodnik po zasadach.</p>
+        </header>
+
+        <section id="basics" aria-labelledby="basics-heading">
+          <h2 id="basics-heading">Podstawy</h2>
+          <p>Brydż gra się standardową talią 52 kart. Każdy gracz otrzymuje 13 kart. Gracze siedzą w pozycjach oznaczonych stronami świata: <strong>N</strong> (północ), <strong>E</strong> (wschód), <strong>S</strong> (południe) i <strong>W</strong> (zachód).</p>
+          <p>Pary tworzą gracze siedzący naprzeciw siebie: N–S oraz E–W.</p>
+          <figure class="article-figure">
+            <img src="img/bridge-table.svg" alt="Diagram stołu brydżowego pokazujący pozycje N, E, S, W">
+            <figcaption>Układ miejsc przy stole brydżowym</figcaption>
+          </figure>
+        </section>
+
+        <section id="suits" aria-labelledby="suits-heading">
+          <h2 id="suits-heading">Kolory kart</h2>
+          <p>W brydżu istnieje hierarchia kolorów, od najniższego do najwyższego:</p>
+          <ol class="suits-list">
+            <li>
+              <img src="img/club.svg" alt="Trefl" class="suit-icon">
+              <span><strong>Trefl</strong> (club) — najniższy kolor</span>
+            </li>
+            <li>
+              <img src="img/diamond.svg" alt="Karo" class="suit-icon">
+              <span><strong>Karo</strong> (diamond)</span>
+            </li>
+            <li>
+              <img src="img/heart.svg" alt="Kier" class="suit-icon">
+              <span><strong>Kier</strong> (heart)</span>
+            </li>
+            <li>
+              <img src="img/spade.svg" alt="Pik" class="suit-icon">
+              <span><strong>Pik</strong> (spade) — najwyższy kolor</span>
+            </li>
+          </ol>
+          <p>Trefl i karo to <em>kolory młodsze</em> (minor suits), a kier i pik to <em>kolory starsze</em> (major suits). Powyżej nich jest jeszcze <strong>bez atu</strong> (no trump).</p>
+        </section>
+
+        <section id="bidding" aria-labelledby="bidding-heading">
+          <h2 id="bidding-heading">Licytacja</h2>
+          <p>Licytacja to pierwsza faza gry. Gracze kolejno składają odzywki, zaczynając od rozdającego. Każda odzywka składa się z <strong>poziomu</strong> (1–7) i <strong>koloru</strong> (trefl, karo, kier, pik lub bez atu).</p>
+          <p>Każda kolejna odzywka musi być wyższa od poprzedniej. Gracz może też spasować, skontrować lub zrekontrować.</p>
+          <div class="info-box" role="note">
+            <h3>Przykład licytacji</h3>
+            <p>W: 1<img src="img/spade.svg" alt="pik" class="inline-suit"> — N: pas — E: 2<img src="img/heart.svg" alt="kier" class="inline-suit"> — S: pas</p>
+            <p>Zachód otworzył licytację odzywką 1 pik, co oznacza zobowiązanie do wzięcia 7 lew (6 + 1) z pikiem jako atutem.</p>
+          </div>
+        </section>
+
+        <section id="play" aria-labelledby="play-heading">
+          <h2 id="play-heading">Rozgrywka</h2>
+          <p>Po zakończeniu licytacji rozpoczyna się rozgrywka. Gracz, który jako pierwszy zalicytował kolor kontraktu, zostaje <strong>rozgrywającym</strong>. Jego partner zostaje <strong>dziadkiem</strong> i wykłada swoje karty na stół.</p>
+          <p>Gra toczy się w 13 <strong>lewach</strong>. W każdej lewie każdy gracz dokłada jedną kartę. Obowiązuje przymus koloru — jeśli posiadasz kartę w kolorze wyjścia, musisz ją zagrać.</p>
+        </section>
+
+        <section id="scoring" aria-labelledby="scoring-heading">
+          <h2 id="scoring-heading">Punktacja</h2>
+          <p>Punktacja w brydżu zależy od wielu czynników:</p>
+          <table class="scoring-table">
+            <thead>
+              <tr>
+                <th scope="col">Kontrakt</th>
+                <th scope="col">Punkty za lewę</th>
+                <th scope="col">Premia za szlemika</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Trefl / Karo</td>
+                <td>20 pkt</td>
+                <td>500 / 750 pkt</td>
+              </tr>
+              <tr>
+                <td>Kier / Pik</td>
+                <td>30 pkt</td>
+                <td>500 / 750 pkt</td>
+              </tr>
+              <tr>
+                <td>Bez atu</td>
+                <td>40/30 pkt</td>
+                <td>500 / 750 pkt</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+      </article>
+
+      <aside class="rules-sidebar" aria-label="Spis treści artykułu">
+        <div class="sidebar-sticky">
+          <h3>Spis treści</h3>
+          <ul class="toc-list">
+            <li><a href="#basics">Podstawy</a></li>
+            <li><a href="#suits">Kolory kart</a></li>
+            <li><a href="#bidding">Licytacja</a></li>
+            <li><a href="#play">Rozgrywka</a></li>
+            <li><a href="#scoring">Punktacja</a></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <img src="img/spade.svg" alt="" class="footer-logo">
+        <span>Bridge Puzzles</span>
+      </div>
+      <div class="footer-links">
+        <h4>Nawigacja</h4>
+        <ul>
+          <li><a href="index.html">Strona główna</a></li>
+          <li><a href="rules.html">Zasady gry</a></li>
+          <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Społeczność</h4>
+        <ul>
+          <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Discord</a></li>
+          <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Bridge Puzzles. Wszystkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-hamburger').addEventListener('click', function() {
+      this.classList.toggle('open');
+      this.setAttribute('aria-expanded', this.classList.contains('open'));
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</body>
+</html>

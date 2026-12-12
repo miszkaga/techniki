@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none">
+  <rect x="50" y="50" width="200" height="200" rx="16" fill="#1a5632" stroke="#0f3d22" stroke-width="3"/>
+  <rect x="60" y="60" width="180" height="180" rx="10" fill="#1f6b3f" stroke="#0f3d22" stroke-width="1"/>
+  <!-- N -->
+  <circle cx="150" cy="40" r="24" fill="#f5f1eb" stroke="#d4a843" stroke-width="2"/>
+  <text x="150" y="47" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#1a1a2e" text-anchor="middle">N</text>
+  <!-- E -->
+  <circle cx="260" cy="150" r="24" fill="#f5f1eb" stroke="#d4a843" stroke-width="2"/>
+  <text x="260" y="157" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#1a1a2e" text-anchor="middle">E</text>
+  <!-- S -->
+  <circle cx="150" cy="260" r="24" fill="#f5f1eb" stroke="#d4a843" stroke-width="2"/>
+  <text x="150" y="267" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#1a1a2e" text-anchor="middle">S</text>
+  <!-- W -->
+  <circle cx="40" cy="150" r="24" fill="#f5f1eb" stroke="#d4a843" stroke-width="2"/>
+  <text x="40" y="157" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#1a1a2e" text-anchor="middle">W</text>
+  <!-- Center cross -->
+  <line x1="150" y1="80" x2="150" y2="220" stroke="#0f3d22" stroke-width="1" stroke-dasharray="4"/>
+  <line x1="80" y1="150" x2="220" y2="150" stroke="#0f3d22" stroke-width="1" stroke-dasharray="4"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" fill="none">
+  <rect width="800" height="1200" fill="#f5f5f5" stroke="#ccc"/>
+  <!-- Navbar -->
+  <rect x="0" y="0" width="800" height="60" fill="#e0e0e0" stroke="#999"/>
+  <text x="30" y="38" font-family="sans-serif" font-size="16" fill="#333">LOGO</text>
+  <text x="400" y="38" font-family="sans-serif" font-size="14" fill="#666">Strona główna | Zasady | Kontakt | PL/EN</text>
+  <!-- Hero -->
+  <rect x="0" y="60" width="800" height="300" fill="#d9e8d9" stroke="#999"/>
+  <text x="400" y="180" font-family="sans-serif" font-size="28" fill="#333" text-anchor="middle">SEKCJA HERO</text>
+  <text x="400" y="210" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Tytuł + opis + przycisk CTA</text>
+  <rect x="300" y="240" width="200" height="40" rx="6" fill="#ccc" stroke="#999"/>
+  <text x="400" y="266" font-family="sans-serif" font-size="14" fill="#333" text-anchor="middle">Zagraj teraz</text>
+  <!-- Tryby gry -->
+  <text x="400" y="400" font-family="sans-serif" font-size="20" fill="#333" text-anchor="middle">TRYBY GRY</text>
+  <rect x="40" y="420" width="220" height="160" rx="8" fill="#fff" stroke="#bbb"/>
+  <text x="150" y="510" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Karta trybu 1</text>
+  <rect x="290" y="420" width="220" height="160" rx="8" fill="#fff" stroke="#bbb"/>
+  <text x="400" y="510" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Karta trybu 2</text>
+  <rect x="540" y="420" width="220" height="160" rx="8" fill="#fff" stroke="#bbb"/>
+  <text x="650" y="510" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Karta trybu 3</text>
+  <!-- O grze -->
+  <text x="400" y="640" font-family="sans-serif" font-size="20" fill="#333" text-anchor="middle">O GRZE BRIDGE</text>
+  <rect x="40" y="660" width="350" height="140" rx="4" fill="#eee" stroke="#bbb"/>
+  <text x="215" y="735" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Obrazek</text>
+  <rect x="420" y="660" width="340" height="140" rx="4" fill="#fff" stroke="#bbb"/>
+  <text x="590" y="735" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Tekst opisowy</text>
+  <!-- Opinie -->
+  <text x="400" y="860" font-family="sans-serif" font-size="20" fill="#333" text-anchor="middle">OPINIE GRACZY</text>
+  <rect x="40" y="880" width="350" height="100" rx="8" fill="#fff" stroke="#bbb"/>
+  <text x="215" y="935" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Cytat gracza 1</text>
+  <rect x="420" y="880" width="340" height="100" rx="8" fill="#fff" stroke="#bbb"/>
+  <text x="590" y="935" font-family="sans-serif" font-size="14" fill="#666" text-anchor="middle">Cytat gracza 2</text>
+  <!-- Footer -->
+  <rect x="0" y="1020" width="800" height="180" fill="#e0e0e0" stroke="#999"/>
+  <text x="400" y="1100" font-family="sans-serif" font-size="16" fill="#333" text-anchor="middle">STOPKA — linki, copyright</text>
+</svg>
